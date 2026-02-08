@@ -1,5 +1,6 @@
 # Accessibility of Healthcare and Health Conditions
 ### DubsTech Datathon 2026; Team name: EqualCare
+#### Team members: Sophia Gould, Chloe Jin, Winnie Lau, Aarna Desai
 
 We will be providing Data Metrics and Machine Learning Models to analyze a [data health](https://github.com/slg8023/Datathon-26-Project/blob/56192165993928958899c5acae1a0ebe27dd7faa/Access_to_Care_Dataset.csv) set relating to accessibility. 
 
@@ -26,6 +27,7 @@ We started with preprocessing the data. To understand the dataset given, we load
   In addition, we also looked at how barrier differences by age, gender and income as well as geographical locations. We saw disparities across income levels as well as gender and age groups. Check these out: [Subgroup_Accessibility_Barriers.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/Subgroup%20Accessibility%20Barriers.ipynb) & this tableau for a hotspot graph [Barrier_hotspots.twbx](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/Barrier_hotspots.twbx)
 
 * **Patterns in Health Topics**
+  
   We further investigated if there were any predictive patterns based off the structure of the data: Asthma, Cancer, and Foundations and Disabilities. This is also preparation for our machine learning model. [Accessability_code_patterns_within_health_topics.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/f9ee80550d8d8148ded03cb21b7e01af740de38a/Accessability_code_patterns_within_health_topics.ipynb)
 
 ### Machine Learning Model
@@ -44,7 +46,7 @@ We built two machine learning models for prediction in [Machine_learning_linear_
 Through this process, we concluded that:
 - The accessibility dataset did not have a direct correlation between heart disease and the 'Healthcare and access quality' taxonomy. This was due to the structer of the NHIS summary data set which did not include condition specific measures of healthcare access.
 
-One machine learning model was built for classification in [Machine_learning_KMeans.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/main/Machine_learning_KMeans.ipynb):
+Another machine learning model was built for classification in [Machine_learning_KMeans.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/main/Machine_learning_KMeans.ipynb):
 - **K-mean Clustering:** To identify the subgroups most at risk, we did a clustering analysis where each subgroup was assigned a cluster label, and a pairplot of the percentage estimates for each topic of healthcare access and disparity was are displayed for each subgroup. Thre clusters were used to separate the groups with high, medium, and low percentages of delayed or low access. We identified 9 subgroups under the cluster with the highest percentage prevalence across all topics. 
 
 # Presentation & Websites
