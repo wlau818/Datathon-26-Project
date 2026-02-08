@@ -15,7 +15,7 @@ In the very begining, we started with preprocessing the data. To initially under
 Then we did data analysis and visualization.
 * **Subgroup Analysis & Taxonomy Review**
 
-  In this section, we are trying to answer this question : Which subgroups experienced the highest rates of delayed or unmet care? We sparked top 5 subgroups for delayed media care did not get needed healthcare services or take medications as needed due to financial constraints. Youu can access this Excel File [Subgroup_Analysis.xlsx](https://github.com/slg8023/Datathon-26-Project/blob/96ea1a2542863e95d60db2fbf37da0675d5d155f/Subgroup%20Analysis.xlsx)
+  In this section, we are trying to answer this question : Which subgroups experienced the highest rates of delayed or unmet care? We sparked top 5 subgroups for delayed media care did not get needed healthcare services or take medications as needed due to financial constraints. Youu can access this Excel File [Subgroup_Analysis.xlsx](https://github.com/slg8023/Datathon-26-Project/blob/96ea1a2542863e95d60db2fbf37da0675d5d155f/Subgroup%20Analysis.xlsx) & the Jupyter Notebook [SubgroupsAnalysis.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/227ae1333eed3add01f4b19e2c3fb18b13e2400b/SubgroupsAnalysis.ipynb)
 * **Data trends within care accessibility and health outcomes**
 
   In this next section, we are trying to answer the question - How do patterns differ by health topics? We found general trends of health topic development with years. See these two Jupyter notebook: [HealthOutcomeChange.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/HealthOutcomeChange.ipynb) & [DelayedCareChanges.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/DelayedCareChanges.ipynb)
@@ -37,12 +37,12 @@ This is were we started to build our ML model to understand some of these questi
 
 We build 3 ML models [Machine_learning_linear_regression.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/f9ee80550d8d8148ded03cb21b7e01af740de38a/Machine_learning_linear_regression.ipynb):
 - **Linar Regression Model:** Estimating the association between heart disease prevalence and the prevalence of delayed access to care in the population. This LRM model predicted that 23.40% of the population would have limited healthcare accessibility within 2025.
-- **Generalized Least Squared:** Estimating the association between heart disease prevalence and year and the prevalence of delayed access to care in the population. This model predicted that the percentage of the population who had limited access to healthcare would decrease from 23.84% in 2024 to 23.44% in 2025. []()
+- **Generalized Least Squared:** Estimating the association between heart disease prevalence and year and the prevalence of delayed access to care in the population. This model predicted that the percentage of the population who had limited access to healthcare would decrease from 23.84% in 2024 to 23.44% in 2025.
 
 Through this process, we conclude that:
 - The accessibility dataset did not have a direct correlation between heart disease and the 'Healthcare and access quality' taxonomy. This was due to the structer of the NHIS summary data set which did not include condition specific measures of healthcare access.
 
-- **K-mean Clustering:** In the end, we did a clustering analysis where aach subgroup was assigned a cluster label, and a pairplot of their percentage estimates are displayed for each topic. We found high percentages of correlations in 9 subgroups in healthcare access [link to be inserted]()
+- **K-mean Clustering:** In the end, we did a clustering analysis where aach subgroup was assigned a cluster label, and a pairplot of their percentage estimates are displayed for each topic. We found high percentages of correlations in 9 subgroups in healthcare access [Machine_learning_KMeans.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/227ae1333eed3add01f4b19e2c3fb18b13e2400b/Machine_learning_KMeans.ipynb)
 
 # Presentation & Websites
 Check out our slides!! [Presentation](https://docs.google.com/presentation/d/1N6bSnReBK-vEaXw_e6ZFZAXY50D2pUK3cPIwKNQ4cBk/edit?usp=sharing)
