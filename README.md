@@ -1,5 +1,5 @@
 # Datathon-26-Project
-We will be providing Data Metrics and Machine Learning Models to analyze a data health set relating to accessibility. 
+We will be providing Data Metrics and Machine Learning Models to analyze a [data health](https://github.com/slg8023/Datathon-26-Project/blob/56192165993928958899c5acae1a0ebe27dd7faa/Access_to_Care_Dataset.csv) set relating to accessibility. 
 # Team name: EqualCare
 **Introduction:**
 The National Health Interview Survey (NHIS) Adult Summary Health Statistics dataset, provided by the U.S. Centers for Disease Control and Prevention (CDC), contains aggregated survey data on health conditions, access to care, and unmet health needs for adults aged 18 and over. This dataset is broken down by condition, demographic group, and year, offering a rich resource to explore who gets help, who faces delays, and where invisible barriers exist in care-seeking. 
@@ -35,10 +35,14 @@ This is were we started to build our ML model to understand some of these questi
 - For the dataset as a whole, predict trends in delayed or missed care over the next year
 - Identify subgroups most at risk of falling through the cracks using clustering or anomaly detection techniques
 
-We build two ML models [Machine_learning_linear_regression.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/f9ee80550d8d8148ded03cb21b7e01af740de38a/Machine_learning_linear_regression.ipynb):
+We build 3 ML models [Machine_learning_linear_regression.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/f9ee80550d8d8148ded03cb21b7e01af740de38a/Machine_learning_linear_regression.ipynb):
 - **Linar Regression Model:** Estimating the association between heart disease prevalence and the prevalence of delayed access to care in the population. This LRM model predicted that 23.40% of the population would have limited healthcare accessibility within 2025.
 - **Generalized Least Squared:** Estimating the association between heart disease prevalence and year and the prevalence of delayed access to care in the population. This model predicted that the percentage of the population who had limited access to healthcare would decrease from 23.84% in 2024 to 23.44% in 2025. []()
 
 Through this process, we conclude that:
 - The accessibility dataset did not have a direct correlation between heart disease and the 'Healthcare and access quality' taxonomy. This was due to the structer of the NHIS summary data set which did not include condition specific measures of healthcare access.
 
+- **K-mean Clustering:** In the end, we did a clustering analysis where aach subgroup was assigned a cluster label, and a pairplot of their percentage estimates are displayed for each topic. We found high percentages of correlations in 9 subgroups in healthcare access [link to be inserted]()
+
+# Presentation & Websites
+Check out our slides!! []
