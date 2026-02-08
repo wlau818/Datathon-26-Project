@@ -21,7 +21,7 @@ Then we did data analysis and visualization.
   In this next section, we are trying to answer the question - How do patterns differ by health topics? We found general trends of health topic development with years. See these two Jupyter notebook: [HealthOutcomeChange.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/HealthOutcomeChange.ipynb) & [DelayedCareChanges.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/DelayedCareChanges.ipynb)
 * **Barrier differences by age, gender and income**
 
-  In addition, we also looked at how barrier differences by age, gender and income as well as geographical locations. We saw disparities across income levels as well as gender and age groups. Check these out: [Subgroup_Accessibility_Barriers.ipynb](https://github.com/slg8023/Datathon-26 Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/Subgroup%20Accessibility%20Barriers.ipynb) & this tableau for hotspot graph [Barrier_hotspots.twbx](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/Barrier_hotspots.twbx)
+  In addition, we also looked at how barrier differences by age, gender and income as well as geographical locations. We saw disparities across income levels as well as gender and age groups. Check these out: [Subgroup_Accessibility_Barriers.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/Subgroup%20Accessibility%20Barriers.ipynb) & this tableau for hotspot graph [Barrier_hotspots.twbx](https://github.com/slg8023/Datathon-26-Project/blob/9c03e41d6034f2911a5226dc29966c66afac7947/Barrier_hotspots.twbx)
 
 * **Patterns in Health Topics**
   We further investigated if there were any predictive patterns based off the structure of the data: Asthma, Cancer, and Foundations and Disabilities. This is a small preparation for our machine learning model. [Accessability_code_patterns_within_health_topics.ipynb](https://github.com/slg8023/Datathon-26-Project/blob/f9ee80550d8d8148ded03cb21b7e01af740de38a/Accessability_code_patterns_within_health_topics.ipynb)
@@ -45,4 +45,4 @@ Through this process, we conclude that:
 - **K-mean Clustering:** In the end, we did a clustering analysis where aach subgroup was assigned a cluster label, and a pairplot of their percentage estimates are displayed for each topic. We found high percentages of correlations in 9 subgroups in healthcare access [link to be inserted]()
 
 # Presentation & Websites
-Check out our slides!! []
+Check out our slides!! [Presentation](https://docs.google.com/presentation/d/1N6bSnReBK-vEaXw_e6ZFZAXY50D2pUK3cPIwKNQ4cBk/edit?usp=sharing)
